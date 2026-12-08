@@ -1,115 +1,65 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Gene%20Elpie%20Landoy&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Product%20Designer%20%C2%B7%20AI%20Engineer&descAlignY=58&descSize=18" alt="Gene Elpie Landoy" />
-</p>
-
-<p align="center">
-  <a href="https://www.elpielandoy.space/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+web%2C+mobile+%26+AI+products;Shipping+apps+to+the+App+Store;On-device+AI+%C2%B7+Local-first+%C2%B7+Privacy-first;Build+useful+things.+Ship+them+for+real." alt="Typing intro" />
-  </a>
-</p>
-
 <div align="center">
 
-📍 Boac, Marinduque, Philippines &nbsp;·&nbsp; 🟢 Open to full-stack roles (web, mobile, AI)
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=30&pause=1400&color=8B949E&center=true&vCenter=true&width=640&height=60&lines=Gene+Elpie+Landoy;Full-stack+developer+%C2%B7+Product+designer;Build+useful+things.+Ship+them+for+real." alt="Gene Elpie Landoy" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-elpielandoy.space-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.elpielandoy.space/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gene-elpie-landoy-b1851b28b)
-[![GitHub followers](https://img.shields.io/github/followers/GeneLandoy?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/GeneLandoy)
-[![Profile views](https://komarev.com/ghpvc/?username=GeneLandoy&style=for-the-badge&color=blueviolet&label=Profile+views)](https://github.com/GeneLandoy)
+Full-stack developer and product designer building web, mobile, and AI products.<br/>
+Currently an AI Engineer at **3XPO**. Based in the Philippines.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://www.elpielandoy.space/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gene-elpie-landoy-b1851b28b)
+[![Followers](https://img.shields.io/github/followers/GeneLandoy?style=flat-square&label=Followers&labelColor=000000&color=333333&logo=github)](https://github.com/GeneLandoy)
 
 </div>
 
----
+<br/>
 
-## 🧑‍💻 About me
+### About
 
-- 🤖 **AI Engineer, Web & Mobile** at **3XPO** — building AI-powered features across web and mobile products
-- 🧭 **Software Engineering Lead** at **DotOrbit Development Team** — product planning and full-stack delivery
-- 🏛️ Built and maintain **LYDS**, a production youth information system for the Local Youth Development Section of Boac
-- 🏆 **AppBuildersPH Hackathon 2026** — shipped *Unhooked*, an offline on-device AI Android app, in 12 hours
-- 🎓 Marinduque State University
-- 💡 I work end to end: planning → UI/UX → frontend → backend → mobile → release
+I take products from rough idea to release: planning, UI/UX, frontend, backend, mobile, and shipping. I care about privacy-first, local-first software and practical on-device AI.
 
----
+- **AI Engineer, Web & Mobile** at 3XPO, building AI features into web and mobile products
+- Built and maintain **LYDS**, a production information system for the Local Youth Development Section of Boac
+- Shipped **Unhooked** in 12 hours at the AppBuildersPH Hackathon 2026
+- Two iOS apps live on the App Store: **Unchainly** and **TidyPaw**
 
-## ⚡ Quick look
+<br/>
 
-```ts
-const gene = {
-  role: ["Full-Stack Developer", "Product Designer", "AI Engineer"],
-  currently: { company: "3XPO", focus: "AI features for web & mobile" },
-  leading: "DotOrbit Development Team",
-  shipped: ["Unchainly", "TidyPaw", "Unhooked", "LYDS", "CertifiCat", "Convertly"],
-  loves: ["local-first apps", "on-device AI", "clean UI", "shipping fast"],
-  openTo: "full-stack roles across web, mobile & AI",
-};
-```
+### Selected work
 
----
+| Project | Description | Stack |
+|:--|:--|:--|
+| **Unchainly** | Private iPhone recovery companion with trigger blocking, journaling, and progress tracking. | SwiftUI, Screen Time API |
+| **TidyPaw** | Private photo cleaner for iPhone and iPad with swipe review and a Face ID vault. | SwiftUI, Face ID |
+| **[Unhooked](https://github.com/GeneLandoy/unhooked)** | Offline Android app that adds a pause before pay-later purchases and doomscrolling. | React Native, Expo, Gemma |
+| **[LYDS](https://github.com/GeneLandoy/lyds)** | Youth information management system running in production for local government. | TypeScript, PostgreSQL |
+| **[Kennel HQ](https://github.com/GeneLandoy/kennel-hq)** | An AI dev team of pixel-art dogs powered by Claude Code: plan, code, test, ship. | HTML, Claude Code |
+| **[MORI](https://github.com/GeneLandoy/Mori-Smart-Action-Engine)** | Smart Action Engine, an AI-powered browser extension. | JavaScript |
+| **[MotoMart IMS](https://github.com/GeneLandoy/motomart-ims)** | Inventory and sales system for motorcycle-parts retailers. | React, Tailwind |
+| **Coral.orbit** | Field app for marine researchers to map coral sites and track their health. | Flutter, Firebase |
 
-## 🛠️ Tech stack
+Full case studies at **[elpielandoy.space](https://www.elpielandoy.space/)**.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind&theme=dark" alt="Web" /><br/>
-  <img src="https://skillicons.dev/icons?i=swift,flutter,dart,androidstudio,firebase,supabase&theme=dark" alt="Mobile" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,python,java,docker,postman,figma,git&theme=dark" alt="Backend & tools" />
-</p>
+<br/>
 
-| Area | Tools |
-|---|---|
-| **Web** | React, Next.js, TypeScript, Node.js, Tailwind CSS |
-| **Mobile** | SwiftUI (iOS/iPadOS), React Native + Expo, Flutter |
-| **AI** | On-device AI (Gemma, LiteRT-LM), LLM integrations, Claude Code workflows |
-| **Data & infra** | PostgreSQL, Firebase, Podman, Postman |
-| **Design** | Product design, UI/UX, Figma, editorial layout |
+### Stack
 
----
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,swift,flutter,dart,firebase,postgres,python,docker,figma,git&perline=15" alt="Tech stack" />
 
-## 🚀 Featured projects
+<sub>Also: React Native, Expo, SwiftUI, on-device AI (Gemma, LiteRT-LM), Podman, Postman</sub>
 
-| Project | What it is | Stack |
-|---|---|---|
-| 📱 **Unchainly** | Private iPhone recovery companion: trigger blocking, journaling, urge tracking, SOS tools. On the App Store. | SwiftUI · Screen Time API · Local-first |
-| 🧠 **[Unhooked](https://github.com/GeneLandoy/unhooked)** | Offline Android app that adds a 10-second pause before pay-later buys or doomscrolling. Hackathon build. | React Native · Expo · Gemma · LiteRT-LM |
-| 🐾 **TidyPaw** | Private photo cleaner for iPhone & iPad with swipe-to-review and a Face ID vault. On the App Store. | SwiftUI · Face ID · Local-first |
-| 🏛️ **[LYDS](https://github.com/GeneLandoy/lyds)** | Production youth information system for Boac's Local Youth Development Section. | TypeScript · PostgreSQL |
-| 🐶 **[Kennel HQ](https://github.com/GeneLandoy/kennel-hq)** | An AI dev team of pixel-art dogs powered by Claude Code: plan, code, test and ship. | HTML · Claude Code |
-| 🧩 **[MORI](https://github.com/GeneLandoy/Mori-Smart-Action-Engine)** | Smart Action Engine — an AI browser extension. | JavaScript |
-| 🏍️ **[MotoMart IMS](https://github.com/GeneLandoy/motomart-ims)** | Inventory and sales system for motorcycle-parts retailers. | React · Tailwind |
-| 🪸 **Coral.orbit** | Field app for DOST Marinduque researchers to map and monitor coral sites. | Flutter · Firebase |
+<br/>
 
-➡️ **See all 13 case studies at [elpielandoy.space](https://www.elpielandoy.space/)**
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=GeneLandoy&theme=dark&hide_border=true&background=0D1117&ring=8B949E&fire=E6EDF3&currStreakLabel=E6EDF3" />
+  <img src="https://streak-stats.demolab.com?user=GeneLandoy&theme=default&hide_border=true&background=FFFFFF&ring=57606A&fire=24292F&currStreakLabel=24292F" alt="GitHub streak" />
+</picture>
+
+<br/>
 
 ---
-
-## 📊 GitHub stats
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GeneLandoy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Gene's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GeneLandoy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=GeneLandoy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GeneLandoy&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-
+<sub>Open to full-stack roles across web, mobile, and AI &nbsp;·&nbsp; <a href="https://www.elpielandoy.space/">elpielandoy.space</a></sub>
 </div>
-
----
-
-## 🤝 Let's work together
-
-I'm open to **full-stack software engineering roles** across web, mobile, and AI, plus freelance and collaboration on products that help real people.
-
-<div align="center">
-
-**[Portfolio](https://www.elpielandoy.space/)** · **[LinkedIn](https://www.linkedin.com/in/gene-elpie-landoy-b1851b28b)**
-
-<sub>Build useful things. Ship them for real.</sub>
-
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
-</p>
